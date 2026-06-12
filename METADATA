@@ -1,9 +1,12 @@
+# DEPRECATED. DO NOT USE. Replacement: external/keyattestation
 name: "android-key-attestation"
 description: "Android Key Attestation validation library"
 third_party {
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/google/android-key-attestation"
+    version: "e3a09702acdc332ef5a6496c5b78a2ca6d2713f8"
+    primary_source: true
   }
   version: "e3a09702acdc332ef5a6496c5b78a2ca6d2713f8"
   license_type: NOTICE
